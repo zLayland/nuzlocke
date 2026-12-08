@@ -54,7 +54,7 @@ lib/poke.js                 PokéAPI integration
 | POST | runs/:id/badges | Record earned badge |
 | POST | runs/:id/posts | Publish update |
 
-## Draft decisions and limitations
+## Decisions and limitations
 
 - Pokémon rows are cached not prepopulated. `game_pokemon` records logged Pokémon, not a complete game Pokédex;
 - Future encounters are fetched from PokéAPI by area and version, with method, conditions, chance and level range. The location list is regional, not guaranteed to include only areas accessible in the selected version. PokéAPI may lack data for newer games, gifts, starters and special encounters. Loading a whole region can take time.
