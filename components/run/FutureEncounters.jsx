@@ -34,7 +34,7 @@ export default function FutureEncounters({ run }) {
                 </p>
                 {source.details.map((d, j) => <p className="text-sm" key={j}>
                     {pretty(d.method.name)} - Lv
-                    {d.min_level}–
+                    {d.min_level}-
                     {d.max_level} -
                     {d.chance}%
                     {d.condition_values.map(c => pretty(c.name)).join(', ')}
